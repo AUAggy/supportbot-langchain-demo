@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local generated data
+data/faiss_index/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Logs and temporary review artifacts
+*.log
+/tmp/
+tmp/
+assets/screenshots/raw/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
